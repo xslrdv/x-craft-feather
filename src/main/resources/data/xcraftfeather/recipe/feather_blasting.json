@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "xcraftfeather:feather_blank",
+  "result": { "id": "minecraft:feather" },
+  "experience": 0.1,
+  "cookingtime": 50
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xcraftfeather:cane_fibers",
+    "xcraftfeather:tar_clump"
+  ],
+  "result": {
+    "id": "xcraftfeather:feather_blank",
+    "count": 1
+  }
+}

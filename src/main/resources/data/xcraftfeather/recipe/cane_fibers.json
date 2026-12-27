@@ -1,0 +1,12 @@
+{
+  "type": "xcraftfeather:tool_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar_cane",
+    "#c:tools/shear"
+  ],
+  "result": {
+    "id": "xcraftfeather:cane_fibers",
+    "count": 4
+  }
+}
