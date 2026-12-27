@@ -1,4 +1,4 @@
-# 🪶 X Craftable Feather
+# 🪶 X Craft Feather
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.4.1-green?style=flat-square&logo=minecraft)
 ![Mod Loader](https://img.shields.io/badge/NeoForge-26.4.1.3--beta%2B-orange?style=flat-square)
@@ -27,7 +27,7 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a balanced full 
 
 ---
 
-## 💡 Why X Craftable Feather?
+## 💡 Why X Craft Feather?
 
 * **Vanilla-Friendly & Balanced**: Carefully tuned recipes that respect early- and mid-game survival progression.
 * **Fair Resource Trade-off**: Uses tool durability, agricultural crops, and multi-step crafting, making *Feather* production earned, not given.
